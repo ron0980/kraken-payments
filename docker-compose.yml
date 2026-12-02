@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./data:/app/data
+  test:
+    build: .
+    command: npm test
